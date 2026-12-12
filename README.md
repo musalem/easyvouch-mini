@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 <div align="center">
 
 # EasyVouch Mini
@@ -76,17 +78,17 @@
 
 | شاشة الاتصال بالسيرفر | قائمة السيرفرات المحفوظة |
 | --- | --- |
-| <img src="screenshots/m1.png" width="420" alt="شاشة الاتصال بسيرفر MikroTik في EasyVouch Mini"> | <img src="screenshots/m2.png" width="420" alt="قائمة السيرفرات المحفوظة في EasyVouch Mini"> |
+| <img src="https://raw.githubusercontent.com/musalem/easyvouch/main/screenshot/m1.png" width="420" alt="شاشة الاتصال بسيرفر MikroTik في EasyVouch Mini"> | <img src="https://raw.githubusercontent.com/musalem/easyvouch/main/screenshot/m2.png" width="420" alt="قائمة السيرفرات المحفوظة في EasyVouch Mini"> |
 | **لوحة التحكم** | **تنبيهات تلجرام** |
-| <img src="screenshots/m3.png" width="420" alt="لوحة تحكم EasyVouch Mini"> | <img src="screenshots/m4.png" width="420" alt="إعداد تنبيهات تلجرام في EasyVouch Mini"> |
+| <img src="https://raw.githubusercontent.com/musalem/easyvouch/main/screenshot/m3.png" width="420" alt="لوحة تحكم EasyVouch Mini"> | <img src="https://raw.githubusercontent.com/musalem/easyvouch/main/screenshot/m4.png" width="420" alt="إعداد تنبيهات تلجرام في EasyVouch Mini"> |
 | **إنشاء الكروت وتصميم الكارت** | **إعدادات التسلسل والتوزيع للطباعة** |
-| <img src="screenshots/m5.png" width="420" alt="إنشاء كروت Hotspot وتصميم الكارت"> | <img src="screenshots/m6.png" width="420" alt="إعدادات تسلسل وتوزيع الكروت داخل صفحة الطباعة"> |
+| <img src="https://raw.githubusercontent.com/musalem/easyvouch/main/screenshot/m5.png" width="420" alt="إنشاء كروت Hotspot وتصميم الكارت"> | <img src="https://raw.githubusercontent.com/musalem/easyvouch/main/screenshot/m6.png" width="420" alt="إعدادات تسلسل وتوزيع الكروت داخل صفحة الطباعة"> |
 | **الباقات والبروفايلات** | **صلاحيات الكروت المتقدمة** |
-| <img src="screenshots/m7.png" width="420" alt="إدارة باقات Hotspot في EasyVouch Mini"> | <img src="screenshots/m8.png" width="420" alt="صلاحيات وتعطيل كروت Hotspot"> |
+| <img src="https://raw.githubusercontent.com/musalem/easyvouch/main/screenshot/m7.png" width="420" alt="إدارة باقات Hotspot في EasyVouch Mini"> | <img src="https://raw.githubusercontent.com/musalem/easyvouch/main/screenshot/m8.png" width="420" alt="صلاحيات وتعطيل كروت Hotspot"> |
 | **تحديث حدود التحميل** | **تشخيص السيرفر** |
-| <img src="screenshots/m9.png" width="420" alt="تحديث حدود التحميل للباقات"> | <img src="screenshots/m10.png" width="420" alt="أداة تشخيص السيرفر في EasyVouch Mini"> |
+| <img src="https://raw.githubusercontent.com/musalem/easyvouch/main/screenshot/m9.png" width="420" alt="تحديث حدود التحميل للباقات"> | <img src="https://raw.githubusercontent.com/musalem/easyvouch/main/screenshot/m10.png" width="420" alt="أداة تشخيص السيرفر في EasyVouch Mini"> |
 | **إعداد راوتر جديد** | **محرر صفحات الدخول** |
-| <img src="screenshots/m11.png" width="420" alt="معالج إعداد راوتر MikroTik جديد"> | <img src="screenshots/m12.png" width="420" alt="محرر صفحات دخول الهوتسبوت مع القوالب"> |
+| <img src="https://raw.githubusercontent.com/musalem/easyvouch/main/screenshot/m11.png" width="420" alt="معالج إعداد راوتر MikroTik جديد"> | <img src="https://raw.githubusercontent.com/musalem/easyvouch/main/screenshot/m12.png" width="420" alt="محرر صفحات دخول الهوتسبوت مع القوالب"> |
 
 ## المتطلبات
 
@@ -154,3 +156,5 @@
 **Product page:** <https://musalem.github.io/easyvouch/mini.html>
 
 *This repository is the public product page. The source code is proprietary and not published here.*
+
+</div>
