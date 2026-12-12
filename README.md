@@ -12,11 +12,11 @@
 
 <br>
 
-[![الموقع](https://img.shields.io/badge/%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9-musalem.github.io%2Feasyvouch-38bdf8?style=for-the-badge)](https://musalem.github.io/easyvouch/mini.html)
-[![الإصدار](https://img.shields.io/badge/%D8%A7%D9%84%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-1.21-22c55e?style=for-the-badge)](https://musalem.github.io/easyvouch/mini.html)
-[![النظام](https://img.shields.io/badge/Windows-7%20%7C%208%20%7C%2010%20%7C%2011-0078D6?style=for-the-badge)](#المتطلبات)
+[![Website](https://img.shields.io/badge/Website-musalem.github.io%2Feasyvouch-38bdf8?style=for-the-badge)](https://musalem.github.io/easyvouch/mini.html)
+[![Version](https://img.shields.io/badge/Version-1.21-22c55e?style=for-the-badge)](https://musalem.github.io/easyvouch/mini.html)
+[![Windows](https://img.shields.io/badge/Windows-7%20%7C%208%20%7C%2010%20%7C%2011-0078D6?style=for-the-badge)](#المتطلبات)
 [![MikroTik](https://img.shields.io/badge/MikroTik-RouterOS-2A428C?style=for-the-badge)](#المتطلبات)
-[![التجربة](https://img.shields.io/badge/%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9-7%20%D8%A3%D9%8A%D8%A7%D9%85-f59e0b?style=for-the-badge)](#الترخيص)
+[![7-day trial](https://img.shields.io/badge/Free%20Trial-7%20Days-f59e0b?style=for-the-badge)](#الترخيص)
 
 <br>
 
