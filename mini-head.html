@@ -1,0 +1,113 @@
+<!--
+  ============================================================
+  EasyVouch Mini — corrected <head> block for mini.html
+  ============================================================
+  HOW TO APPLY
+  1) Open mini.html in the easyvouch repo.
+  2) Delete these two existing lines:
+       <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+       <title>إيزي فوش ميني</title>
+  3) Paste everything below right after <meta name="viewport" ...>, before the
+     <link href="https://cdnjs...font-awesome..." > line.
+     Keep the existing charset, viewport, icon links, fonts and <style> as they are.
+  4) Upload mini-og.png to the repo root (same folder as mini.png).
+  5) Update "softwareVersion" here every time you release a new build.
+
+  WHY EACH PART
+  - title + description: they are what the search result shows, and the only
+    place the Latin name "EasyVouch Mini" gets attached to this page.
+  - canonical: stops the page competing with the homepage.
+  - og: tags: control how the link looks when shared on WhatsApp/Telegram/Facebook.
+  - JSON-LD: structured data that Google and AI tools read to know this is a
+    Windows software product called EasyVouch Mini.
+  - "isAccessibleForFree": false is accurate (paid, with a 7-day trial).
+    There is deliberately no price in the structured data: a wrong price is
+    worse than no price. Add "offers" with a real price when you want to.
+  ============================================================
+-->
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<!-- SEO -->
+<title>EasyVouch Mini — إدارة كروت المايكروتك وطباعتها | MusaleM</title>
+<meta name="description" content="EasyVouch Mini (إيزي فوش ميني) برنامج ويندوز لإدارة سيرفرات MikroTik وتوليد كروت الهوتسبوت و User Manager و Broadband وطباعتها وتصميمها. تجربة مجانية 7 أيام.">
+<meta name="author" content="MusaleM for Software">
+<link rel="canonical" href="https://musalem.github.io/easyvouch/mini.html">
+<link rel="sitemap" type="application/xml" href="/easyvouch/sitemap.xml">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EasyVouch">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="EasyVouch Mini — إدارة كروت المايكروتك">
+<meta property="og:description" content="برنامج ويندوز لإدارة سيرفرات MikroTik وتوليد كروت الهوتسبوت وطباعتها. يدعم Hotspot و User Manager و Broadband. تجربة مجانية 7 أيام.">
+<meta property="og:image" content="https://musalem.github.io/easyvouch/mini-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="EasyVouch Mini — إيزي فوش ميني">
+<meta property="og:url" content="https://musalem.github.io/easyvouch/mini.html">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="EasyVouch Mini — إدارة كروت المايكروتك">
+<meta name="twitter:description" content="برنامج ويندوز لإدارة سيرفرات MikroTik وتوليد كروت الهوتسبوت وطباعتها. تجربة مجانية 7 أيام.">
+<meta name="twitter:image" content="https://musalem.github.io/easyvouch/mini-og.png">
+
+<!-- Structured data: SoftwareApplication -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "EasyVouch Mini",
+  "alternateName": ["إيزي فوش ميني", "Easy Vouch Mini"],
+  "applicationCategory": "BusinessApplication",
+  "applicationSubCategory": "MikroTik voucher manager",
+  "operatingSystem": "Windows 7, Windows 8, Windows 10, Windows 11",
+  "softwareVersion": "1.21",
+  "inLanguage": ["ar", "en"],
+  "url": "https://musalem.github.io/easyvouch/mini.html",
+  "downloadUrl": "https://musalem.github.io/easyvouch/mini.html",
+  "description": "EasyVouch Mini is a Windows desktop application for managing MikroTik RouterOS servers and generating, designing and printing hotspot vouchers. It supports Hotspot, User Manager and Broadband (PPPoE) setups, connects to the router directly with no intermediate server, and includes a voucher designer, batch printing, profile and permission management, a hotspot login page editor, server diagnostics and Telegram alerts.",
+  "featureList": [
+    "Direct connection to MikroTik RouterOS over LAN, public IP or VPS",
+    "Batch hotspot voucher generation and sequential printing",
+    "Voucher card designer with print-quality output",
+    "Package and profile management with speed, duration and price",
+    "Card permissions: time-based disabling, download limits, tethering control",
+    "Hotspot login page editor with 5 free templates",
+    "Server diagnostics with 11 automated checks",
+    "One-click new router setup wizard",
+    "Telegram notifications"
+  ],
+  "screenshot": [
+    "https://musalem.github.io/easyvouch/screenshot/m1.png",
+    "https://musalem.github.io/easyvouch/screenshot/m3.png",
+    "https://musalem.github.io/easyvouch/screenshot/m5.png",
+    "https://musalem.github.io/easyvouch/screenshot/m7.png",
+    "https://musalem.github.io/easyvouch/screenshot/m10.png",
+    "https://musalem.github.io/easyvouch/screenshot/m12.png"
+  ],
+  "isAccessibleForFree": false,
+  "publisher": {
+    "@type": "Organization",
+    "name": "MusaleM for Software",
+    "url": "https://musalem.github.io/easyvouch/",
+    "founder": {
+      "@type": "Person",
+      "name": "Mustafa Shaheen"
+    }
+  }
+}
+</script>
+
+<!-- ============================================================
+     ONE MORE EDIT IN THE BODY (not the head)
+     The page's main heading is currently Arabic only. Make it carry both
+     names so the Latin string exists in the visible text too:
+
+       <h1>إيزي فوش ميني <span lang="en">EasyVouch Mini</span></h1>
+
+     Do the same for lite.html later, with the name EasyVouch Lite.
+     ============================================================ -->
