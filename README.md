@@ -48,9 +48,9 @@
 
 | البيئة | الاستخدام |
 | :--- | :--- |
-| <span dir="ltr">**Hotspot**</span> | كروت دخول لشبكات الواي فاي والكافيهات والمشاريع الصغيرة |
-| <span dir="ltr">**User Manager**</span> | مستخدمون وباقات على يوزرمانجر المايكروتك |
-| <span dir="ltr">**Broadband / PPPoE**</span> | اشتراكات إنترنت منزلية ومشتركو البرودباند |
+| **<span dir="ltr">Hotspot</span>** | كروت دخول لشبكات الواي فاي والكافيهات والمشاريع الصغيرة |
+| **<span dir="ltr">User Manager</span>** | مستخدمون وباقات على يوزرمانجر المايكروتك |
+| **<span dir="ltr">Broadband / PPPoE</span>** | اشتراكات إنترنت منزلية ومشتركو البرودباند |
 
 ## لمن هذا البرنامج
 
@@ -63,10 +63,10 @@
 
 ### 🔌 اتصال مرن مع <span dir="ltr">MikroTik</span>
 
-- دعم الاتصال عبر <span dir="ltr">**LAN**</span> أو <span dir="ltr">**VPS**</span> / سيرفرات سحابية أو <span dir="ltr">**IP**</span> عام.
+- دعم الاتصال عبر **<span dir="ltr">LAN</span>** أو **<span dir="ltr">VPS</span>** / سيرفرات سحابية أو **<span dir="ltr">IP</span>** عام.
 - تنفيذ مباشر على الراوتر بدون أي سيرفر وسيط بين البرنامج والمايكروتك.
 - إدارة مركزية لعدد غير محدود من السيرفرات والراوترات.
-- دعم جميع إصدارات <span dir="ltr">**RouterOS**</span>.
+- دعم جميع إصدارات **<span dir="ltr">RouterOS</span>**.
 
 ### 🖨️ توليد الكروت وطباعتها
 
@@ -78,7 +78,7 @@
 
 ### 🎨 تصميم الكروت
 
-- محرر تصميم يعتمد على محرك <span dir="ltr">**SkiaSharp**</span>.
+- محرر تصميم يعتمد على محرك **<span dir="ltr">SkiaSharp</span>**.
 - تحريك العناصر بحرية وسحبها بالماوس، وتكبير وتصغير مباشر.
 - تحكم دقيق في النصوص والخطوط.
 - إخراج بجودة عالية جاهز للطباعة.
@@ -132,7 +132,7 @@
 
 1. حمّل النسخة التجريبية من صفحة المنتج: <span dir="ltr"><https://musalem.github.io/easyvouch/mini.html></span>
 2. فك ضغط الملف في مجلد على الجهاز.
-3. تأكد من تثبيت <span dir="ltr">**.NET Framework 4.8**</span>.
+3. تأكد من تثبيت **<span dir="ltr">.NET Framework 4.8</span>**.
 4. شغّل البرنامج، ثم أدخل عنوان السيرفر وبورت الـ <span dir="ltr">API</span> (الافتراضي <span dir="ltr">8728</span>) واسم المستخدم وكلمة المرور، واضغط اتصال.
 
 ## الترخيص
@@ -158,7 +158,6 @@
 ## روابط
 
 - الموقع الرسمي: <span dir="ltr"><https://musalem.github.io/easyvouch/></span>
-- متجر <span dir="ltr">MusaleM for Software</span>: <span dir="ltr"><https://musalem.github.io/store/></span>
 - <span dir="ltr">EasyVouch Lite</span> (نسخة الهوتسبوت الخفيفة): <span dir="ltr"><https://musalem.github.io/easyvouch/lite.html></span>
 - <span dir="ltr">MikroVault</span> (حماية وتشفير صفحات الهوتسبوت): <span dir="ltr"><https://musalem.github.io/easyvouch/mikrovault.html></span>
 
